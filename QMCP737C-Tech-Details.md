@@ -12,9 +12,9 @@ Summarize the concerns from customer simmers:
 
 
 # Feature
-	* • Guarantee perfectly support X-Plane 11 ZIBO Boeing 737-800
-	* • Support P3D V4 PMDG 737NGX 737NGXu
-	* • One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
+	* Guarantee perfectly support X-Plane 11 ZIBO Boeing 737-800
+	* Support P3D V4 PMDG 737NGX 737NGXu
+	* One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
 	* API is open, you can program the API with FlyWithLua if you are a programmer
 	* Designed for desktop, the layout is close to real 737 aircraft, but size is scaled down
 	* Customized knobs has comfort touch feelings
@@ -45,27 +45,35 @@ It is include in software Qmdev
 Hold "HDG SEL", "APP", "ALT HLD" 3 buttons together, the heading display will show "d30"(by default), means delay time is 30 ms. Rotate heading knob to adjust delay time, after your adjustment is done, press heading rotatory knob to save the value into hardware. Or press "VOR LOC" to exit without save, but current setting value still work until power off the panel
 
 What QMCP737C can do
+
 https://www.bilibili.com/video/av55754220
 
 How QMCP737C is made    
+
  https://www.bilibili.com/video/av61105524
 
 QMC737C overview
+
 https://www.bilibili.com/video/av57731325/
 
 QMCP737C new software Qmdev (in Chinese)
+
 https://www.bilibili.com/video/BV1ev411i7Xb
  
 QMC737C hand-on review (in Chinese)
+
 https://www.bilibili.com/video/av55467873
  
 QMC737C customer review (in Chinese)
+
  https://www.ixigua.com/i6723041037310231048/
 
 QMC737C customer review II (in Chinese)
+
  https://www.ixigua.com/i6723500753173873166/
 
 QMCP737C with PMDG737NGX (in Chinese)
+
 https://www.bilibili.com/video/BV1H7411B7dd
 
 	
