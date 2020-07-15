@@ -12,19 +12,19 @@ Summarize the concerns from customer simmers:
 
 
 # Feature
-	* Guarantee perfectly support X-Plane 11 ZIBO Boeing 737-800
-	* Support P3D V4 PMDG 737NGX 737NGXu
-	* One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
-	* API is open, you can program the API with FlyWithLua if you are a programmer
-	* Designed for desktop, the layout is close to real 737 aircraft, but size is scaled down
-	* Customized knobs has comfort touch feelings
-	* Radio and Nav 2-layer knobs is close to real 737 aircraft
-	* Detailed designed backlight will cage your heart
-	* Toggle buttons have clear positional touch feeling
-	* The button sense is designed for easy operation
-	* The VESA75 mount is compatible
-	* USB plug-and-play, designed as common USB joystick, supports Windows/Linux/Mac
-	* Easy Firmware update if required
+* Guarantee perfectly support X-Plane 11 ZIBO Boeing 737-800
+* Support P3D V4 PMDG 737NGX 737NGXu
+* One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
+* API is open, you can program the API with FlyWithLua if you are a programmer
+* Designed for desktop, the layout is close to real 737 aircraft, but size is scaled down
+* Customized knobs has comfort touch feelings
+* Radio and Nav 2-layer knobs is close to real 737 aircraft
+* Detailed designed backlight will cage your heart
+* Toggle buttons have clear positional touch feeling
+* The button sense is designed for easy operation
+* The VESA75 mount is compatible
+* USB plug-and-play, designed as common USB joystick, supports Windows/Linux/Mac
+* Easy Firmware update if required
 	
 # Hidden functions
 
