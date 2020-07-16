@@ -6,7 +6,7 @@ it matches Quickmade product name
 
 example:
 
-DEVICE;"QMCP737C"
+    DEVICE;"QMCP737C"
 
 # MATCH
 this .cfg file matches aircraft ICAO and tailnumber
