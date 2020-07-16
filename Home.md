@@ -25,7 +25,7 @@ Summarize the concerns from customer simmers:
 	
 # Hidden functions
 
-## Manual control backlight brightness
+## Manual adjust backlight brightness
 
 Press, hold and rotate CRS2
 
