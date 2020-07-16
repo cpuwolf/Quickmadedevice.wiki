@@ -13,7 +13,7 @@ this .cfg file matches aircraft ICAO and tailnumber
 
 example
 
-MATCH;"B738";"ZB738"
+    MATCH;"B738";"ZB738"
 
 #ROTATE
 rotatory knob definition
@@ -32,9 +32,8 @@ ROTATE;''data type'';''decrease knob index'';''increase knob index'';''fast step
 
 example
 
-ROTATE;"i";0;1;5;1;0;0;360;"laminar/B738/autopilot/course_pilot"
-
-ROTATE;"f";24;25;300.0;100.0;1;-6000;6000;"sim/cockpit/autopilot/vertical_velocity"
+    ROTATE;"i";0;1;5;1;0;0;360;"laminar/B738/autopilot/course_pilot"
+    ROTATE;"f";24;25;300.0;100.0;1;-6000;6000;"sim/cockpit/autopilot/vertical_velocity"
 
 # ASSIGN
 define key assignment when auto key assignment is triggered
@@ -43,4 +42,4 @@ define key assignment when auto key assignment is triggered
 ASSIGN;''knob index'';''dataref string''
 
 example
-ASSIGN;5;"sim/none/none"
+    ASSIGN;5;"sim/none/none"
