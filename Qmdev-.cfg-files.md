@@ -1,0 +1,45 @@
+Qmdev .cfg files are located inside folder cfg.
+the naming convention is qmdev-*.cfg.
+
+# DEVICE
+it matches Quickmade product name
+
+example:
+
+DEVICE;"QMCP737C"
+
+# MATCH
+this .cfg file matches aircraft ICAO and tailnumber
+
+example
+
+MATCH;"B738";"ZB738"
+
+#ROTATE
+rotatory knob definition
+
+## format:
+ROTATE;<data type>;<decrease knob index>;<increase knob index>;<fast step>;<small step>;<rotate mode>;<min value>;<max value>;<dataref string>
+
+### <data type>
+"i": integer
+"f": float
+
+### <rotate mode>
+0: ignore <min value> <max value>
+1: use <min value> <max value>
+2: use <min value> <max value>, and round back
+
+example
+
+ROTATE;"i";0;1;5;1;0;0;360;"laminar/B738/autopilot/course_pilot"
+ROTATE;"f";24;25;300.0;100.0;1;-6000;6000;"sim/cockpit/autopilot/vertical_velocity"
+
+# ASSIGN
+define key assignment when auto key assignment is triggered
+
+## format:
+ASSIGN;knob index>;<dataref string>
+
+example
+ASSIGN;5;"sim/none/none"
