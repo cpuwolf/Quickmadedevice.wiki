@@ -42,4 +42,5 @@ define key assignment when auto key assignment is triggered
 ASSIGN;''knob index'';''dataref string''
 
 example
+
     ASSIGN;5;"sim/none/none"
