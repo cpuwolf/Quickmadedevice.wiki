@@ -2,7 +2,7 @@
 
 After your payment  is done, production will take 1~3 days if lucky, normally will take one month to produce
 
-# Please read at first
+# Please read first
 Summarize the concerns from customer simmers:
 1. Price is crystal clear, the bracket is not included.
 1. Don't pay until you have confidence of Quickmade. Once the production is on-going, the refund is not acceptable
