@@ -19,7 +19,7 @@ MATCH;"B738";"ZB738"
 rotatory knob definition
 
 ## format:
-ROTATE;<<data type>>;<decrease knob index>;<increase knob index>;<fast step>;<small step>;<rotate mode>;<min value>;<max value>;<dataref string>
+ROTATE;'''data type''';<decrease knob index>;<increase knob index>;<fast step>;<small step>;<rotate mode>;<min value>;<max value>;<dataref string>
 
 ### <data type>
 "i": integer
