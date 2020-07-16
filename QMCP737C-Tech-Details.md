@@ -7,7 +7,7 @@ Summarize the concerns from customer simmers:
 1. Price is crystal clear, the bracket is not included.
 1. Don't pay until you have confidence of Quickmade. Once the production is on-going, the refund is not acceptable
 1. This is handcrafted artwork, there is no factory, everything is done in garage. So production will take 1~3 days if all materials I have in hand, normally will take one month to produce, please be patient
-1. Product customer support, please contact me Quickmade. Email: quickmade@qq.com
+1. Product customer support, please contact me Email: cpuwolf@gmail.com
 1. QMCP737C = Quickmade MCP737 combo
 
 
