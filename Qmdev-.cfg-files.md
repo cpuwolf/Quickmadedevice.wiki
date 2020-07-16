@@ -19,16 +19,16 @@ MATCH;"B738";"ZB738"
 rotatory knob definition
 
 ## format:
-ROTATE;''data type'';<decrease knob index>;<increase knob index>;<fast step>;<small step>;<rotate mode>;<min value>;<max value>;<dataref string>
+ROTATE;''data type'';''decrease knob index'';''increase knob index'';''fast step'';''small step'';''rotate mode'';''min value'';''max value'';''dataref string''
 
-### <data type>
+### ''data type''
 "i": integer
 "f": float
 
-### <rotate mode>
-0: ignore <min value> <max value>
-1: use <min value> <max value>
-2: use <min value> <max value>, and round back
+### ''rotate mode''
+0: ignore ''min value'' ''max value''
+1: use ''min value'' ''max value''
+2: use ''min value'' ''max value'', and round back
 
 example
 
@@ -39,7 +39,7 @@ ROTATE;"f";24;25;300.0;100.0;1;-6000;6000;"sim/cockpit/autopilot/vertical_veloci
 define key assignment when auto key assignment is triggered
 
 ## format:
-ASSIGN;knob index>;<dataref string>
+ASSIGN;''knob index'';''dataref string''
 
 example
 ASSIGN;5;"sim/none/none"
