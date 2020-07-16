@@ -15,10 +15,8 @@ Summarize the concerns from customer simmers:
 * Support P3D V4 PMDG 737NGX 737NGXu
 * One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
 * API is open, you can program the API with FlyWithLua if you are a programmer
-* Designed for desktop, the layout is close to real 737 aircraft, but size is scaled down
 * Customized knobs has comfort touch feelings
 * Radio and Nav 2-layer knobs is close to real 737 aircraft
-* Detailed designed backlight will cage your heart
 * Toggle buttons have clear positional touch feeling
 * The button sense is designed for easy operation
 * The VESA75 mount is compatible
@@ -29,11 +27,11 @@ Summarize the concerns from customer simmers:
 
 ## Manual control backlight brightness
 
-Hold and rotate CRS2
+Press, hold and rotate CRS2
 
-## Manual  control display brightness
+## Manual adjust digital display brightness
 
-Hold and rotate ALT
+Press, hold and rotate ALT
 
 ## X-Plane auto button assignment
 
@@ -42,6 +40,10 @@ It is include in software Qmdev
 ## Rotatory knobs delay time adjustment
 
 Hold "HDG SEL", "APP", "ALT HLD" 3 buttons together, the heading display will show "d30"(by default), means delay time is 30 ms. Rotate heading knob to adjust delay time, after your adjustment is done, press heading rotatory knob to save the value into hardware. Or press "VOR LOC" to exit without save, but current setting value still work until power off the panel
+
+## Firmware Upgrade Mode
+
+Press and hold the“COURSE” knob and plugin the USB cable.
 
 What QMCP737C can do
 
