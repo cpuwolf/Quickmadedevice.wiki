@@ -18,7 +18,7 @@ example
 #ROTATE
 rotatory knob definition
 
-## format:
+## format
 ROTATE;''data type'';''decrease knob index'';''increase knob index'';''fast step'';''small step'';''rotate mode'';''min value'';''max value'';''dataref string''
 
 ### ''data type''
@@ -42,14 +42,14 @@ define key assignment when auto key assignment is triggered
 
 if you have one key both having ASSIGN and ROTATE, then ASSIGN will not take effects
 
-## format:
+## format
 ASSIGN;''knob index'';''dataref string''
 
 example
 
     ASSIGN;5;"sim/none/none"
 
-#DFKEY
+# DFKEY
 
 ## format
 DFKEY;''knob index'';''dataref string''
