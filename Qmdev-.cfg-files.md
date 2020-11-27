@@ -38,9 +38,22 @@ example
 # ASSIGN
 define key assignment when auto key assignment is triggered
 
+## hints
+
+if you have one key both having ASSIGN and ROTATE, then ASSIGN will not take effects
+
 ## format:
 ASSIGN;''knob index'';''dataref string''
 
 example
 
     ASSIGN;5;"sim/none/none"
+
+#DFKEY
+
+## format
+DFKEY;''knob index'';''dataref string''
+
+example
+
+    DFKEY;23;"757Avionics/CDU/mcdu_menu"
