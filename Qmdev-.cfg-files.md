@@ -15,7 +15,7 @@ example
 
     MATCH;"B738";"ZB738"
 
-#ROTATE
+# ROTATE
 rotatory knob definition
 
 ## format
