@@ -11,6 +11,7 @@ ulua is built in qmdev.
 The best way to study ulua is to read existing .lua files. We have given lots of examples for variant aircrafts
 
 ## olog ##
+debug messages, which be examined in X-Plane 11 debug log file-log.txt
 
 example
 
@@ -23,6 +24,7 @@ example
     add_do_loop("LED_UPD()")
 
 ## uluasetTimeout ##
+delay function execution
 
 example
 
@@ -49,8 +51,11 @@ example
 
 ## builtin Global variables ##
 
-PLANE_ICAO
-PLANE_TAILNUMBER
-AIRCRAFT_FILENAME
-AIRCRAFT_PATH
+ PLANE_ICAO
+
+ PLANE_TAILNUMBER
+
+ AIRCRAFT_FILENAME
+
+ AIRCRAFT_PATH
 
