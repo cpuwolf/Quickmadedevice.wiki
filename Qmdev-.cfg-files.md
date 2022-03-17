@@ -1,6 +1,13 @@
 Qmdev .cfg files are located inside folder cfg.
 the naming convention is qmdev-*.cfg.
 
+# #
+line comments must line start with #
+
+example:
+
+   # changed by cpuwolf
+
 # DEVICE
 it matches Quickmade product name
 
