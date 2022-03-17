@@ -9,11 +9,18 @@ example:
     DEVICE;"QMCP737C"
 
 # MATCH
-this .cfg file matches aircraft ICAO and tailnumber
+this .cfg file line matches aircraft ICAO and tailnumber
 
 example
 
     MATCH;"B738";"ZB738"
+
+# FATCH
+this .cfg line matches the aircraft file name
+
+example
+
+    FATCH;"777-200ER_xp11.acf"
 
 # ROTATE
 rotatory knob definition
