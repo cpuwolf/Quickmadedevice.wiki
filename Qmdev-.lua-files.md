@@ -1,0 +1,56 @@
+
+# where are .lua files #
+
+.lua file are located at
+
+X-Plane 11\Resources\plugins\qmdev\data
+
+# ulua APIs #
+
+ulua is built in qmdev.
+The best way to study ulua is to read existing .lua files. We have given lots of examples for variant aircrafts
+
+## olog ##
+
+example
+
+    olog(string.format('cpuwolf %f %f = "%s"\n', b, fq, dirname .. planeicaoval))
+
+## add_do_loop ##
+
+example
+
+    add_do_loop("LED_UPD()")
+
+## uluasetTimeout ##
+
+example
+
+    uluasetTimeout("timer_cbfunc()", 5000)
+
+## uluaFind ##
+
+example
+
+    fhandle = uluaFind("sim/cockpit/electrical/battery_on")
+    df_hg = uluaFind("sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot")
+
+## uluaGet ##
+
+example
+
+    a = uluaGet(fhandle)
+
+## uluaSet ##
+
+example
+
+    uluaSet(df_hg, 29.88)
+
+## builtin Global variables ##
+
+PLANE_ICAO
+PLANE_TAILNUMBER
+AIRCRAFT_FILENAME
+AIRCRAFT_PATH
+
