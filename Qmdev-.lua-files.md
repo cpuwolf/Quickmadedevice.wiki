@@ -10,18 +10,18 @@ X-Plane 11\Resources\plugins\qmdev\data
 ulua is built in qmdev.
 The best way to study ulua is to read existing .lua files. We have given lots of examples for variant aircrafts
 
-## olog ##
+## uluaLog ##
 debug messages, which be examined in X-Plane 11 debug log file-log.txt
 
 example
 
-    olog(string.format('cpuwolf %f %f = "%s"\n', b, fq, dirname .. planeicaoval))
+    uluaLog(string.format('cpuwolf %f %f = "%s"\n', b, fq, dirname .. planeicaoval))
 
-## add_do_loop ##
+## uluaAddDoLoop ##
 
 example
 
-    add_do_loop("LED_UPD()")
+    uluaAddDoLoop("LED_UPD()")
 
 ## uluasetTimeout ##
 delay function execution
