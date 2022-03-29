@@ -69,8 +69,8 @@ binding a key to a dataref, toggle a dataref value.
 you know, usually a key can only binding to a command, not a dataref
 
 ## format
-DFKEY;''knob index'';''dataref string''
+DFKEY;''knob index'';''pressed value'';''release value'';''dataref string''
 
 example
 
-    DFKEY;23;"757Avionics/CDU/mcdu_menu"
+    DFKEY;23;1;0;"757Avionics/CDU/mcdu_menu"
