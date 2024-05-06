@@ -22,14 +22,14 @@ example:
 
     DEVICE;"QMCP737C"
 
-# MATCH
+# MATCH (deprecated)
 this .cfg file line matches aircraft ICAO and tailnumber
 
 example
 
     MATCH;"B738";"ZB738"
 
-# FATCH
+# FATCH (deprecated)
 this .cfg line matches the aircraft file name
 
 example
