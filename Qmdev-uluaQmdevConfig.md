@@ -77,7 +77,7 @@ example
     ROTATE;"f";24;25;300.0;100.0;1;-6000;6000;"sim/cockpit/autopilot/vertical_velocity"
 
 # ASSIGN
-define key assignment when auto key assignment is triggered
+assign a command to a key
 
 ## hints
 
