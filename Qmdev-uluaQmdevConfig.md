@@ -81,3 +81,14 @@ DFKEY;''knob index'';''pressed value'';''release value'';''dataref string''
 example
 
     DFKEY;23;1;0;"757Avionics/CDU/mcdu_menu"
+
+
+# TDFKEY
+
+
+## format
+TDFKEY;''knob index'';''dataref string''
+
+example
+
+    TDFKEY;6;"anim/186/button"
