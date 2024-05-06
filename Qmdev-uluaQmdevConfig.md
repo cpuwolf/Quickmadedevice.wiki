@@ -85,6 +85,7 @@ example
 
 # TDFKEY
 
+binding a key to a dataref, toggle a dataref value.
 
 ## format
 TDFKEY;''knob index'';''dataref string''
