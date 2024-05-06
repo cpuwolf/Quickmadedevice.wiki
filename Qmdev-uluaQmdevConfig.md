@@ -1,8 +1,13 @@
 Qmdev .cfg files are located inside folder cfg.
 the naming convention is qmdev-*.cfg.
 
-! Starting from Qmdev 6.0, .cfg files have been removed, they have been integrated into .lua files
+Starting from Qmdev 6.0, .cfg files have been removed, they have been integrated into .lua files, invoke API uluaQmdevConfig() will do the same
 
+example:
+
+    uluaQmdevConfig(5, 'DFKEY;0;1;0;"ixeg/733/FMC/cdu1_lsk_1L"')
+
+ 
 # \#
 line comments must line start with #
 
