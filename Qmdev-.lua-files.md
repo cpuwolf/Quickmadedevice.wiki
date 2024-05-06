@@ -49,6 +49,10 @@ example
 
     uluaSet(df_hg, 29.88)
 
+## uluaQmdevConfig ##
+
+details info https://github.com/cpuwolf/Quickmadedevice/wiki/Qmdev-uluaQmdevConfig()
+
 ## builtin Global variables ##
 
  PLANE_ICAO
