@@ -15,7 +15,7 @@ example:
 
     # changed by cpuwolf
 
-# DEVICE
+# DEVICE (deprecated)
 it matches Quickmade product name
 
 example:
