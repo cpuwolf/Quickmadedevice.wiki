@@ -7,6 +7,26 @@ example:
 
     uluaQmdevConfig(5, 'DFKEY;0;1;0;"ixeg/733/FMC/cdu1_lsk_1L"')
 
+
+# Quickmade devices id
+
+    Qgmc710=1
+    Qmcp737c=2
+    Qg1k_pfd=3
+    Qg1k_mfd=4
+
+    Qcdu_b737=5
+    Qcdu_a320=6
+
+    Qfcu=7
+    Qmpe=8
+
+First officer mode
+
+    Qcdu_b737=0x105
+    Qcdu_a320=0x106
+
+
  
 # \#
 line comments must line start with #
