@@ -53,6 +53,15 @@ example
 
 details info https://github.com/cpuwolf/Quickmadedevice/wiki/Qmdev-uluaQmdevConfig()
 
+
+## ilua_is_acfpath_excluded ##
+
+it excludes patternstr from aircraft file path
+
+for example
+
+    ilua_is_acfpath_excluded(patternstr)
+
 ## builtin Global variables ##
 
  PLANE_ICAO
