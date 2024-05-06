@@ -51,8 +51,29 @@ example
 
 ## uluaQmdevConfig ##
 
-details info https://github.com/cpuwolf/Quickmadedevice/wiki/Qmdev-uluaQmdevConfig()
+details info 
 
+https://github.com/cpuwolf/Quickmadedevice/wiki/Qmdev-uluaQmdevConfig()
+
+## iDataRef:New ##
+
+it is similar with uluaFind, but it saved a copy of old/new data.
+
+## iDataRef:Changed ##
+
+
+for example
+
+    if iDataRef:Changed() then
+    end
+
+## iDataRef:Update ##
+
+update copy of old data
+
+for example
+
+    iDataRef:Update()
 
 ## ilua_is_acfpath_excluded ##
 
