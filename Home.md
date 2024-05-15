@@ -14,7 +14,7 @@ Summarize the concerns from customer simmers:
 * Guarantee perfectly support X-Plane 11 ZIBO Boeing 737-800
 * Support P3D V4 PMDG 737NGX 737NGXu
 * One piece of hardware supports multiple aircrafts. Other aircrafts in X-Plane, you need some hard work to do your own key assignment one by one
-* API is open, you can program the API with FlyWithLua if you are a programmer
+* API is open, you can program the our own Lua API
 * Customized knobs has comfort touch feelings
 * Radio and Nav 2-layer knobs is close to real 737 aircraft
 * Toggle buttons have clear positional touch feeling
