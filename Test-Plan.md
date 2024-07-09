@@ -10,3 +10,6 @@
 
 1. insert a new device
 1. remove an old device, and re-plugin the old device
+
+# Dual devices
+1. Dual MFD rotation test in debug mode
