@@ -86,9 +86,12 @@ for example
 ## uluaAddToggleMenu ##
 
 dynamically add menu from lua.
+
 param1: menu English name
 param2: menu Chinese name
-param3: create a lua global variable, global variable name
+param3: create a lua global variable, global variable name. value is 1 when the user checks the menu, value is 0 when the user unchecks the menu.
+
+The user menu selection will be memorized
 
 for example
 
