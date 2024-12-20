@@ -83,6 +83,17 @@ for example
 
     ilua_is_acfpath_excluded(patternstr)
 
+## uluaAddToggleMenu ##
+
+dynamically add menu from lua.
+param1: menu English name
+param2: menu Chinese name
+param3: create a lua global variable, global variable name
+
+for example
+
+    uluaAddToggleMenu("dis 737C gear/flap", "禁用737C起落架/襟翼", "g_dis_qmcp737c_pmdg737_gear_flap")
+
 ## builtin Global variables ##
 
  PLANE_ICAO
@@ -92,4 +103,5 @@ for example
  AIRCRAFT_FILENAME
 
  AIRCRAFT_PATH
+
 
