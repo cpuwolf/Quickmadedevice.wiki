@@ -85,6 +85,9 @@ for example
 
 ## uluaAddToggleMenu ##
 
+QmdevSimConnect 4.7 and above
+Qmdev 6.6 and above
+
 dynamically add menu from lua.
 
 param1: menu English name
@@ -96,6 +99,10 @@ The user menu selection will be memorized
 for example
 
     uluaAddToggleMenu("dis 737C gear/flap", "禁用737C起落架/襟翼", "g_dis_qmcp737c_pmdg737_gear_flap")
+    if g_dis_qmcp737c_pmdg737_gear_flap == 0 then
+    ...
+    end
+
 
 ## builtin Global variables ##
 
